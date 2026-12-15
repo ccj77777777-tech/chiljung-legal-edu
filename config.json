@@ -1,0 +1,31 @@
+{
+  "roster": {
+    "path": "data/사원명부.xlsx",
+    "sheet": null,
+    "columns": {
+      "employee_id": "사번",
+      "name": "성명",
+      "department": [
+        "본부",
+        "사업부",
+        "실"
+      ],
+      "status": null
+    },
+    "inactive_values": [],
+    "_설명": "department: 소속 열 목록(본부, 사업부, 실 순서). 이어 붙여 '본부 사업부 실'로 쓴다. 재직구분 열이 생기면 status에 열 이름을, inactive_values에 [\"퇴직\"] 등을 적는다."
+  },
+  "employee_id": {
+    "length": 7,
+    "numeric_only": true
+  },
+  "input_dir": "input",
+  "output_dir": "output",
+  "extract": {
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "dpi": 200,
+    "workers": 4
+  },
+  "filename_date_pattern": "(20\\d{2})[-_.]?(\\d{2})[-_.]?(\\d{2})"
+}

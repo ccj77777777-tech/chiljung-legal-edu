@@ -1,0 +1,6 @@
+anthropic>=2.21
+pymupdf
+pandas
+openpyxl
+pydantic>=2
+reportlab   # 테스트용 가짜 서명지 생성에만 필요
